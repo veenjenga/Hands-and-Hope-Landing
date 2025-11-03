@@ -1,0 +1,166 @@
+body {
+  box-sizing: border-box;
+}
+
+.accessibility-controls {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border: 2px solid #e5e7eb;
+}
+
+.font-size-small * {
+  font-size: 0.875rem !important;
+}
+.font-size-medium * {
+  font-size: 1rem !important;
+}
+.font-size-large * {
+  font-size: 1.25rem !important;
+}
+.font-size-xlarge * {
+  font-size: 1.5rem !important;
+}
+
+.font-size-small h1 {
+  font-size: 2rem !important;
+}
+.font-size-medium h1 {
+  font-size: 2.5rem !important;
+}
+.font-size-large h1 {
+  font-size: 3rem !important;
+}
+.font-size-xlarge h1 {
+  font-size: 3.5rem !important;
+}
+
+.font-size-small h2 {
+  font-size: 1.5rem !important;
+}
+.font-size-medium h2 {
+  font-size: 2rem !important;
+}
+.font-size-large h2 {
+  font-size: 2.5rem !important;
+}
+.font-size-xlarge h2 {
+  font-size: 3rem !important;
+}
+
+.font-size-small h3 {
+  font-size: 1.125rem !important;
+}
+.font-size-medium h3 {
+  font-size: 1.25rem !important;
+}
+.font-size-large h3 {
+  font-size: 1.5rem !important;
+}
+.font-size-xlarge h3 {
+  font-size: 1.75rem !important;
+}
+
+.contrast-normal {
+  filter: none;
+  background-color: inherit;
+  color: inherit;
+}
+.contrast-high {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.contrast-higher {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+}
+
+.contrast-high *,
+.contrast-high .bg-white,
+.contrast-high .feature-card,
+.contrast-high .accessibility-controls,
+.contrast-high nav,
+.contrast-high section,
+.contrast-high footer,
+.contrast-high .hero-gradient {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.contrast-higher *,
+.contrast-higher .bg-white,
+.contrast-higher .feature-card,
+.contrast-higher .accessibility-controls,
+.contrast-higher nav,
+.contrast-higher section,
+.contrast-higher footer,
+.contrast-higher .hero-gradient {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+
+.contrast-high input,
+.contrast-high textarea,
+.contrast-high select,
+.contrast-high button {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.contrast-higher input,
+.contrast-higher textarea,
+.contrast-higher select,
+.contrast-higher button {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+
+.smooth-transition {
+  transition: all 0.3s ease;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary:hover {
+  background-color: #f3f4f6;
+}
+
+/* Focus styles for accessibility */
+button:focus,
+a:focus,
+input:focus {
+  outline: 3px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* High contrast mode adjustments */
+@media (prefers-contrast: high) {
+  .hero-gradient {
+    background: #1f2937;
+  }
+}
+
+@view-transition {
+  navigation: auto;
+}
